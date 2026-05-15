@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sourcery CLI"
+  short_description: "Run local Sourcery code reviews from the CLI"
+  default_prompt: "Use $sourcery-cli-skill to review my local changes with Sourcery CLI."
